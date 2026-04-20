@@ -3,8 +3,8 @@
 name: Harbor SaaS # Service Plan Name
 deployment:
   hostedDeployment:
-    AwsAccountId: "339713121445"
-    AWSBootstrapRoleAccountArn: arn:aws:iam::339713121445:role/omnistrate-bootstrap-role
+    AwsAccountId: "<AWS_ACCOUNT_ID>"
+    AWSBootstrapRoleAccountArn: arn:aws:iam::<AWS_ACCOUNT_ID>:role/omnistrate-bootstrap-role
 
 loadBalancers:
   https:
