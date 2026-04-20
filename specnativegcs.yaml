@@ -3,9 +3,9 @@
 name: Harbor SaaS w/ GCS # Service Plan Name
 deployment:
   hostedDeployment:
-    GcpProjectId: omnistrate-test-dp
-    GcpProjectNumber: "383746634676"
-    GcpServiceAccountEmail: "omnistrate-bootstrap@omnistrate-test-dp.iam.gserviceaccount.com"
+    GcpProjectId: <GCP_INFO>
+    GcpProjectNumber: "<GCP_INFO>"
+    GcpServiceAccountEmail: "<GCP_INFO>"
 
 loadBalancers:
   https:
